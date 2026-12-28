@@ -1,0 +1,1919 @@
+{
+  "ranAt": "2026-12-28T08:16:08.108Z",
+  "chain": "base",
+  "chainId": 8453,
+  "note": "Read-only. No payment, nothing signed or sent.",
+  "passed": 7,
+  "total": 7,
+  "checks": [
+    {
+      "name": "live: owner with unlimited canonical approvals -> WARN",
+      "ok": true,
+      "summary": "WARN, active=7, warn=7",
+      "multicallUsed": true,
+      "rpcRequests": 1,
+      "elapsedMs": 122
+    },
+    {
+      "name": "live: default scan completes via Multicall3 in 1 RPC request",
+      "ok": true,
+      "summary": "multicallUsed=true rpcRequests=1"
+    },
+    {
+      "name": "live: every flagged allowance has exact approve(spender,0) revoke calldata",
+      "ok": true,
+      "summary": "revokeBatch=7"
+    },
+    {
+      "name": "live: owner with bounded canonical allowance -> SAFE",
+      "ok": true,
+      "summary": "SAFE, active=1"
+    },
+    {
+      "name": "live: custom EOA spender classified eoa via eth_getCode; OFAC spender flagged sanctioned",
+      "ok": true,
+      "summary": "eoa=eoa ofacSanctioned=true"
+    },
+    {
+      "name": "live: registry alias/address in tokens does not duplicate",
+      "ok": true,
+      "summary": "tokens=11"
+    },
+    {
+      "name": "live stdio MCP tools/call audit_wallet_approvals",
+      "ok": true,
+      "summary": "verdict=WARN active=7"
+    }
+  ],
+  "details": {
+    "warnOwner": {
+      "verdict": "WARN",
+      "owner": "0x2f00007aa800286e002f7600a500cd924d00d359",
+      "ownerSanctioned": false,
+      "chain": "base",
+      "chainId": 8453,
+      "reasonCodes": [
+        "UNLIMITED_APPROVAL_CANONICAL_SPENDER"
+      ],
+      "scannedTokens": [
+        {
+          "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "symbol": "USDC",
+          "decimals": 6,
+          "registry": true
+        },
+        {
+          "address": "0x4200000000000000000000000000000000000006",
+          "symbol": "WETH",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+          "symbol": "cbBTC",
+          "decimals": 8,
+          "registry": true
+        },
+        {
+          "address": "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22",
+          "symbol": "cbETH",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+          "symbol": "AERO",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+          "symbol": "USDbC",
+          "decimals": 6,
+          "registry": true
+        },
+        {
+          "address": "0x50c5725949a6f0c72e6c4a641f24049a917db0cb",
+          "symbol": "DAI",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42",
+          "symbol": "EURC",
+          "decimals": 6,
+          "registry": true
+        },
+        {
+          "address": "0x4ed4e862860bed51a9570b96d89af5e1b0efefed",
+          "symbol": "DEGEN",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b",
+          "symbol": "VIRTUAL",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0xc1cba3fcea344f92d9239c08c0568f6f2f0ee452",
+          "symbol": "wstETH",
+          "decimals": 18,
+          "registry": true
+        }
+      ],
+      "scannedSpenders": [
+        {
+          "address": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+          "name": "Permit2 (canonical)",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0x6ff5693b99212da76ad316178a184ab56d299b43",
+          "name": "Uniswap Universal Router (Base)",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0xfdf682f51fe81aa4898f0ae2163d8a55c127fbc7",
+          "name": "Uniswap Universal Router 2.1.1 (Base)",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0xd6145b2d3f379919e8cdeda7b97e37c4b2ca9c40",
+          "name": "Uniswap Universal Router 2.1.2 (Base)",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0x2626664c2603336e57b271c5c0b26f421741e481",
+          "name": "Uniswap V3 SwapRouter02 (Base)",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "name": "Aerodrome Router (Base)",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0xa238dd80c259a72e81d7e4664a9801593f98d1c5",
+          "name": "Aave V3 Pool (Base)",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0x111111125421ca6dc452d289314280a0f8842a65",
+          "name": "1inch Aggregation Router v6",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0xdef1c0ded9bec7f1a1670819833240f027b25eff",
+          "name": "0x Exchange Proxy",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0x0000000000001ff3684f28c67538d4d072c22734",
+          "name": "0x AllowanceHolder",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0x19ceead7105607cd444f5ad10dd51356436095a1",
+          "name": "Odos Router v2",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0x6131b5fae19ea4f9d964eac0408e4408b66337b5",
+          "name": "KyberSwap MetaAggregationRouterV2",
+          "type": "canonical",
+          "sanctioned": false
+        }
+      ],
+      "totalPairsChecked": 132,
+      "activeAllowancesCount": 7,
+      "flaggedCount": 7,
+      "highRiskCount": 0,
+      "warnCount": 7,
+      "safeCount": 0,
+      "allowances": [
+        {
+          "token": "0x4200000000000000000000000000000000000006",
+          "tokenSymbol": "WETH",
+          "tokenDecimals": 18,
+          "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "spenderName": "Aerodrome Router (Base)",
+          "spenderType": "canonical",
+          "spenderSanctioned": false,
+          "allowance": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+          "allowanceFormatted": "115792089237316195423570985008687907853269984665640564039457.584007913129639935",
+          "unlimited": true,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.000000000000000001",
+          "atRiskAmount": "1",
+          "atRiskAmountFormatted": "0.000000000000000001",
+          "riskLevel": "WARN",
+          "reasonCodes": [
+            "UNLIMITED_APPROVAL_CANONICAL_SPENDER"
+          ],
+          "revokeTx": {
+            "chainId": 8453,
+            "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+            "to": "0x4200000000000000000000000000000000000006",
+            "data": "0x095ea7b3000000000000000000000000cf77a3ba9a5ca399b7c97c74d54e5b1beb874e430000000000000000000000000000000000000000000000000000000000000000",
+            "value": "0x0",
+            "method": "approve(address,uint256)",
+            "args": {
+              "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+              "amount": "0"
+            }
+          }
+        },
+        {
+          "token": "0x4200000000000000000000000000000000000006",
+          "tokenSymbol": "WETH",
+          "tokenDecimals": 18,
+          "spender": "0x111111125421ca6dc452d289314280a0f8842a65",
+          "spenderName": "1inch Aggregation Router v6",
+          "spenderType": "canonical",
+          "spenderSanctioned": false,
+          "allowance": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+          "allowanceFormatted": "115792089237316195423570985008687907853269984665640564039457.584007913129639935",
+          "unlimited": true,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.000000000000000001",
+          "atRiskAmount": "1",
+          "atRiskAmountFormatted": "0.000000000000000001",
+          "riskLevel": "WARN",
+          "reasonCodes": [
+            "UNLIMITED_APPROVAL_CANONICAL_SPENDER"
+          ],
+          "revokeTx": {
+            "chainId": 8453,
+            "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+            "to": "0x4200000000000000000000000000000000000006",
+            "data": "0x095ea7b3000000000000000000000000111111125421ca6dc452d289314280a0f8842a650000000000000000000000000000000000000000000000000000000000000000",
+            "value": "0x0",
+            "method": "approve(address,uint256)",
+            "args": {
+              "spender": "0x111111125421ca6dc452d289314280a0f8842a65",
+              "amount": "0"
+            }
+          }
+        },
+        {
+          "token": "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22",
+          "tokenSymbol": "cbETH",
+          "tokenDecimals": 18,
+          "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+          "spenderName": "Permit2 (canonical)",
+          "spenderType": "canonical",
+          "spenderSanctioned": false,
+          "allowance": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+          "allowanceFormatted": "115792089237316195423570985008687907853269984665640564039457.584007913129639935",
+          "unlimited": true,
+          "ownerBalance": "145712499413",
+          "ownerBalanceFormatted": "0.000000145712499413",
+          "atRiskAmount": "145712499413",
+          "atRiskAmountFormatted": "0.000000145712499413",
+          "riskLevel": "WARN",
+          "reasonCodes": [
+            "UNLIMITED_APPROVAL_CANONICAL_SPENDER"
+          ],
+          "revokeTx": {
+            "chainId": 8453,
+            "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+            "to": "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22",
+            "data": "0x095ea7b3000000000000000000000000000000000022d473030f116ddee9f6b43ac78ba30000000000000000000000000000000000000000000000000000000000000000",
+            "value": "0x0",
+            "method": "approve(address,uint256)",
+            "args": {
+              "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+              "amount": "0"
+            }
+          }
+        },
+        {
+          "token": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+          "tokenSymbol": "AERO",
+          "tokenDecimals": 18,
+          "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "spenderName": "Aerodrome Router (Base)",
+          "spenderType": "canonical",
+          "spenderSanctioned": false,
+          "allowance": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+          "allowanceFormatted": "115792089237316195423570985008687907853269984665640564039457.584007913129639935",
+          "unlimited": true,
+          "ownerBalance": "0",
+          "ownerBalanceFormatted": "0",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "WARN",
+          "reasonCodes": [
+            "UNLIMITED_APPROVAL_CANONICAL_SPENDER"
+          ],
+          "revokeTx": {
+            "chainId": 8453,
+            "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+            "to": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+            "data": "0x095ea7b3000000000000000000000000cf77a3ba9a5ca399b7c97c74d54e5b1beb874e430000000000000000000000000000000000000000000000000000000000000000",
+            "value": "0x0",
+            "method": "approve(address,uint256)",
+            "args": {
+              "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+              "amount": "0"
+            }
+          }
+        },
+        {
+          "token": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+          "tokenSymbol": "USDbC",
+          "tokenDecimals": 6,
+          "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "spenderName": "Aerodrome Router (Base)",
+          "spenderType": "canonical",
+          "spenderSanctioned": false,
+          "allowance": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+          "allowanceFormatted": "115792089237316195423570985008687907853269984665640564039457584007913129.639935",
+          "unlimited": true,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.000001",
+          "atRiskAmount": "1",
+          "atRiskAmountFormatted": "0.000001",
+          "riskLevel": "WARN",
+          "reasonCodes": [
+            "UNLIMITED_APPROVAL_CANONICAL_SPENDER"
+          ],
+          "revokeTx": {
+            "chainId": 8453,
+            "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+            "to": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+            "data": "0x095ea7b3000000000000000000000000cf77a3ba9a5ca399b7c97c74d54e5b1beb874e430000000000000000000000000000000000000000000000000000000000000000",
+            "value": "0x0",
+            "method": "approve(address,uint256)",
+            "args": {
+              "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+              "amount": "0"
+            }
+          }
+        },
+        {
+          "token": "0x4ed4e862860bed51a9570b96d89af5e1b0efefed",
+          "tokenSymbol": "DEGEN",
+          "tokenDecimals": 18,
+          "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "spenderName": "Aerodrome Router (Base)",
+          "spenderType": "canonical",
+          "spenderSanctioned": false,
+          "allowance": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+          "allowanceFormatted": "115792089237316195423570985008687907853269984665640564039457.584007913129639935",
+          "unlimited": true,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.000000000000000001",
+          "atRiskAmount": "1",
+          "atRiskAmountFormatted": "0.000000000000000001",
+          "riskLevel": "WARN",
+          "reasonCodes": [
+            "UNLIMITED_APPROVAL_CANONICAL_SPENDER"
+          ],
+          "revokeTx": {
+            "chainId": 8453,
+            "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+            "to": "0x4ed4e862860bed51a9570b96d89af5e1b0efefed",
+            "data": "0x095ea7b3000000000000000000000000cf77a3ba9a5ca399b7c97c74d54e5b1beb874e430000000000000000000000000000000000000000000000000000000000000000",
+            "value": "0x0",
+            "method": "approve(address,uint256)",
+            "args": {
+              "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+              "amount": "0"
+            }
+          }
+        },
+        {
+          "token": "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b",
+          "tokenSymbol": "VIRTUAL",
+          "tokenDecimals": 18,
+          "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "spenderName": "Aerodrome Router (Base)",
+          "spenderType": "canonical",
+          "spenderSanctioned": false,
+          "allowance": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+          "allowanceFormatted": "115792089237316195423570985008687907853269984665640564039457.584007913129639935",
+          "unlimited": true,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.000000000000000001",
+          "atRiskAmount": "1",
+          "atRiskAmountFormatted": "0.000000000000000001",
+          "riskLevel": "WARN",
+          "reasonCodes": [
+            "UNLIMITED_APPROVAL_CANONICAL_SPENDER"
+          ],
+          "revokeTx": {
+            "chainId": 8453,
+            "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+            "to": "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b",
+            "data": "0x095ea7b3000000000000000000000000cf77a3ba9a5ca399b7c97c74d54e5b1beb874e430000000000000000000000000000000000000000000000000000000000000000",
+            "value": "0x0",
+            "method": "approve(address,uint256)",
+            "args": {
+              "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+              "amount": "0"
+            }
+          }
+        }
+      ],
+      "revokeBatch": [
+        {
+          "token": "0x4200000000000000000000000000000000000006",
+          "tokenSymbol": "WETH",
+          "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "riskLevel": "WARN",
+          "chainId": 8453,
+          "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+          "to": "0x4200000000000000000000000000000000000006",
+          "data": "0x095ea7b3000000000000000000000000cf77a3ba9a5ca399b7c97c74d54e5b1beb874e430000000000000000000000000000000000000000000000000000000000000000",
+          "value": "0x0",
+          "method": "approve(address,uint256)",
+          "args": {
+            "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+            "amount": "0"
+          }
+        },
+        {
+          "token": "0x4200000000000000000000000000000000000006",
+          "tokenSymbol": "WETH",
+          "spender": "0x111111125421ca6dc452d289314280a0f8842a65",
+          "riskLevel": "WARN",
+          "chainId": 8453,
+          "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+          "to": "0x4200000000000000000000000000000000000006",
+          "data": "0x095ea7b3000000000000000000000000111111125421ca6dc452d289314280a0f8842a650000000000000000000000000000000000000000000000000000000000000000",
+          "value": "0x0",
+          "method": "approve(address,uint256)",
+          "args": {
+            "spender": "0x111111125421ca6dc452d289314280a0f8842a65",
+            "amount": "0"
+          }
+        },
+        {
+          "token": "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22",
+          "tokenSymbol": "cbETH",
+          "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+          "riskLevel": "WARN",
+          "chainId": 8453,
+          "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+          "to": "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22",
+          "data": "0x095ea7b3000000000000000000000000000000000022d473030f116ddee9f6b43ac78ba30000000000000000000000000000000000000000000000000000000000000000",
+          "value": "0x0",
+          "method": "approve(address,uint256)",
+          "args": {
+            "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+            "amount": "0"
+          }
+        },
+        {
+          "token": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+          "tokenSymbol": "AERO",
+          "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "riskLevel": "WARN",
+          "chainId": 8453,
+          "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+          "to": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+          "data": "0x095ea7b3000000000000000000000000cf77a3ba9a5ca399b7c97c74d54e5b1beb874e430000000000000000000000000000000000000000000000000000000000000000",
+          "value": "0x0",
+          "method": "approve(address,uint256)",
+          "args": {
+            "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+            "amount": "0"
+          }
+        },
+        {
+          "token": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+          "tokenSymbol": "USDbC",
+          "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "riskLevel": "WARN",
+          "chainId": 8453,
+          "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+          "to": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+          "data": "0x095ea7b3000000000000000000000000cf77a3ba9a5ca399b7c97c74d54e5b1beb874e430000000000000000000000000000000000000000000000000000000000000000",
+          "value": "0x0",
+          "method": "approve(address,uint256)",
+          "args": {
+            "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+            "amount": "0"
+          }
+        },
+        {
+          "token": "0x4ed4e862860bed51a9570b96d89af5e1b0efefed",
+          "tokenSymbol": "DEGEN",
+          "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "riskLevel": "WARN",
+          "chainId": 8453,
+          "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+          "to": "0x4ed4e862860bed51a9570b96d89af5e1b0efefed",
+          "data": "0x095ea7b3000000000000000000000000cf77a3ba9a5ca399b7c97c74d54e5b1beb874e430000000000000000000000000000000000000000000000000000000000000000",
+          "value": "0x0",
+          "method": "approve(address,uint256)",
+          "args": {
+            "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+            "amount": "0"
+          }
+        },
+        {
+          "token": "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b",
+          "tokenSymbol": "VIRTUAL",
+          "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "riskLevel": "WARN",
+          "chainId": 8453,
+          "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+          "to": "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b",
+          "data": "0x095ea7b3000000000000000000000000cf77a3ba9a5ca399b7c97c74d54e5b1beb874e430000000000000000000000000000000000000000000000000000000000000000",
+          "value": "0x0",
+          "method": "approve(address,uint256)",
+          "args": {
+            "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+            "amount": "0"
+          }
+        }
+      ],
+      "sanctions": {
+        "completed": true,
+        "list": "OFAC Specially Designated Nationals (SDN) List",
+        "listDate": "12/18/2026",
+        "addressesInSnapshot": 127,
+        "hits": []
+      },
+      "checkedAt": "2026-12-28T08:16:05.866Z",
+      "meta": {
+        "multicallUsed": true,
+        "rpcUsed": "mainnet.base.org",
+        "rpcRequests": 1,
+        "cache": {
+          "code": {
+            "hits": 0,
+            "misses": 0,
+            "entries": 0,
+            "ttlSeconds": 21600
+          },
+          "tokenMeta": {
+            "hits": 0,
+            "misses": 0,
+            "entries": 0,
+            "ttlSeconds": 21600
+          }
+        },
+        "elapsedMs": 122,
+        "dataSources": "Direct Base JSON-RPC (Multicall3 aggregate3 / eth_call / eth_getCode) + bundled OFAC SDN snapshot",
+        "note": "Read-only scan. revokeTx entries are unsigned approve(spender, 0) transactions for the owner to review and sign. Permit2 internal allowances are not ERC-20 allowances and are not listed."
+      }
+    },
+    "safeOwner": {
+      "verdict": "SAFE",
+      "owner": "0xc3ce1bf56fcb1b1f0caaaefb9587c137ec768f8f",
+      "ownerSanctioned": false,
+      "chain": "base",
+      "chainId": 8453,
+      "reasonCodes": [],
+      "scannedTokens": [
+        {
+          "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "symbol": "USDC",
+          "decimals": 6,
+          "registry": true
+        },
+        {
+          "address": "0x4200000000000000000000000000000000000006",
+          "symbol": "WETH",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+          "symbol": "cbBTC",
+          "decimals": 8,
+          "registry": true
+        },
+        {
+          "address": "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22",
+          "symbol": "cbETH",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+          "symbol": "AERO",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+          "symbol": "USDbC",
+          "decimals": 6,
+          "registry": true
+        },
+        {
+          "address": "0x50c5725949a6f0c72e6c4a641f24049a917db0cb",
+          "symbol": "DAI",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42",
+          "symbol": "EURC",
+          "decimals": 6,
+          "registry": true
+        },
+        {
+          "address": "0x4ed4e862860bed51a9570b96d89af5e1b0efefed",
+          "symbol": "DEGEN",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b",
+          "symbol": "VIRTUAL",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0xc1cba3fcea344f92d9239c08c0568f6f2f0ee452",
+          "symbol": "wstETH",
+          "decimals": 18,
+          "registry": true
+        }
+      ],
+      "scannedSpenders": [
+        {
+          "address": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+          "name": "Permit2 (canonical)",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0x6ff5693b99212da76ad316178a184ab56d299b43",
+          "name": "Uniswap Universal Router (Base)",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0xfdf682f51fe81aa4898f0ae2163d8a55c127fbc7",
+          "name": "Uniswap Universal Router 2.1.1 (Base)",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0xd6145b2d3f379919e8cdeda7b97e37c4b2ca9c40",
+          "name": "Uniswap Universal Router 2.1.2 (Base)",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0x2626664c2603336e57b271c5c0b26f421741e481",
+          "name": "Uniswap V3 SwapRouter02 (Base)",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "name": "Aerodrome Router (Base)",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0xa238dd80c259a72e81d7e4664a9801593f98d1c5",
+          "name": "Aave V3 Pool (Base)",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0x111111125421ca6dc452d289314280a0f8842a65",
+          "name": "1inch Aggregation Router v6",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0xdef1c0ded9bec7f1a1670819833240f027b25eff",
+          "name": "0x Exchange Proxy",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0x0000000000001ff3684f28c67538d4d072c22734",
+          "name": "0x AllowanceHolder",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0x19ceead7105607cd444f5ad10dd51356436095a1",
+          "name": "Odos Router v2",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0x6131b5fae19ea4f9d964eac0408e4408b66337b5",
+          "name": "KyberSwap MetaAggregationRouterV2",
+          "type": "canonical",
+          "sanctioned": false
+        }
+      ],
+      "totalPairsChecked": 132,
+      "activeAllowancesCount": 1,
+      "flaggedCount": 0,
+      "highRiskCount": 0,
+      "warnCount": 0,
+      "safeCount": 1,
+      "allowances": [
+        {
+          "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "tokenSymbol": "USDC",
+          "tokenDecimals": 6,
+          "spender": "0x6131b5fae19ea4f9d964eac0408e4408b66337b5",
+          "spenderName": "KyberSwap MetaAggregationRouterV2",
+          "spenderType": "canonical",
+          "spenderSanctioned": false,
+          "allowance": "2456834",
+          "allowanceFormatted": "2.456834",
+          "unlimited": false,
+          "ownerBalance": "2426930",
+          "ownerBalanceFormatted": "2.42693",
+          "atRiskAmount": "2426930",
+          "atRiskAmountFormatted": "2.42693",
+          "riskLevel": "SAFE",
+          "reasonCodes": [],
+          "revokeTx": null
+        }
+      ],
+      "revokeBatch": [],
+      "sanctions": {
+        "completed": true,
+        "list": "OFAC Specially Designated Nationals (SDN) List",
+        "listDate": "12/18/2026",
+        "addressesInSnapshot": 127,
+        "hits": []
+      },
+      "checkedAt": "2026-12-28T08:16:06.402Z",
+      "meta": {
+        "multicallUsed": true,
+        "rpcUsed": "mainnet.base.org",
+        "rpcRequests": 1,
+        "cache": {
+          "code": {
+            "hits": 0,
+            "misses": 0,
+            "entries": 0,
+            "ttlSeconds": 21600
+          },
+          "tokenMeta": {
+            "hits": 0,
+            "misses": 0,
+            "entries": 0,
+            "ttlSeconds": 21600
+          }
+        },
+        "elapsedMs": 35,
+        "dataSources": "Direct Base JSON-RPC (Multicall3 aggregate3 / eth_call / eth_getCode) + bundled OFAC SDN snapshot",
+        "note": "Read-only scan. revokeTx entries are unsigned approve(spender, 0) transactions for the owner to review and sign. Permit2 internal allowances are not ERC-20 allowances and are not listed."
+      }
+    },
+    "customSpenders": {
+      "verdict": "SAFE",
+      "owner": "0x2f00007aa800286e002f7600a500cd924d00d359",
+      "ownerSanctioned": false,
+      "chain": "base",
+      "chainId": 8453,
+      "reasonCodes": [],
+      "scannedTokens": [
+        {
+          "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "symbol": "USDC",
+          "decimals": 6,
+          "registry": true
+        },
+        {
+          "address": "0x4200000000000000000000000000000000000006",
+          "symbol": "WETH",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+          "symbol": "cbBTC",
+          "decimals": 8,
+          "registry": true
+        },
+        {
+          "address": "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22",
+          "symbol": "cbETH",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+          "symbol": "AERO",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+          "symbol": "USDbC",
+          "decimals": 6,
+          "registry": true
+        },
+        {
+          "address": "0x50c5725949a6f0c72e6c4a641f24049a917db0cb",
+          "symbol": "DAI",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42",
+          "symbol": "EURC",
+          "decimals": 6,
+          "registry": true
+        },
+        {
+          "address": "0x4ed4e862860bed51a9570b96d89af5e1b0efefed",
+          "symbol": "DEGEN",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b",
+          "symbol": "VIRTUAL",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0xc1cba3fcea344f92d9239c08c0568f6f2f0ee452",
+          "symbol": "wstETH",
+          "decimals": 18,
+          "registry": true
+        }
+      ],
+      "scannedSpenders": [
+        {
+          "address": "0x000000000000000000000000000000000000beef",
+          "name": null,
+          "type": "eoa",
+          "sanctioned": false
+        },
+        {
+          "address": "0x8576acc5c05d6ce88f4e49bf65bdf0c62f91353c",
+          "name": null,
+          "type": "eoa",
+          "sanctioned": true
+        }
+      ],
+      "totalPairsChecked": 22,
+      "activeAllowancesCount": 0,
+      "flaggedCount": 0,
+      "highRiskCount": 0,
+      "warnCount": 0,
+      "safeCount": 0,
+      "allowances": [
+        {
+          "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "tokenSymbol": "USDC",
+          "tokenDecimals": 6,
+          "spender": "0x000000000000000000000000000000000000beef",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": false,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "2",
+          "ownerBalanceFormatted": "0.000002",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        },
+        {
+          "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "tokenSymbol": "USDC",
+          "tokenDecimals": 6,
+          "spender": "0x8576acc5c05d6ce88f4e49bf65bdf0c62f91353c",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": true,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "2",
+          "ownerBalanceFormatted": "0.000002",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        },
+        {
+          "token": "0x4200000000000000000000000000000000000006",
+          "tokenSymbol": "WETH",
+          "tokenDecimals": 18,
+          "spender": "0x000000000000000000000000000000000000beef",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": false,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.000000000000000001",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        },
+        {
+          "token": "0x4200000000000000000000000000000000000006",
+          "tokenSymbol": "WETH",
+          "tokenDecimals": 18,
+          "spender": "0x8576acc5c05d6ce88f4e49bf65bdf0c62f91353c",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": true,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.000000000000000001",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        },
+        {
+          "token": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+          "tokenSymbol": "cbBTC",
+          "tokenDecimals": 8,
+          "spender": "0x000000000000000000000000000000000000beef",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": false,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.00000001",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        },
+        {
+          "token": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+          "tokenSymbol": "cbBTC",
+          "tokenDecimals": 8,
+          "spender": "0x8576acc5c05d6ce88f4e49bf65bdf0c62f91353c",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": true,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.00000001",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        },
+        {
+          "token": "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22",
+          "tokenSymbol": "cbETH",
+          "tokenDecimals": 18,
+          "spender": "0x000000000000000000000000000000000000beef",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": false,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "145712499413",
+          "ownerBalanceFormatted": "0.000000145712499413",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        },
+        {
+          "token": "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22",
+          "tokenSymbol": "cbETH",
+          "tokenDecimals": 18,
+          "spender": "0x8576acc5c05d6ce88f4e49bf65bdf0c62f91353c",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": true,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "145712499413",
+          "ownerBalanceFormatted": "0.000000145712499413",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        },
+        {
+          "token": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+          "tokenSymbol": "AERO",
+          "tokenDecimals": 18,
+          "spender": "0x000000000000000000000000000000000000beef",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": false,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "0",
+          "ownerBalanceFormatted": "0",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        },
+        {
+          "token": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+          "tokenSymbol": "AERO",
+          "tokenDecimals": 18,
+          "spender": "0x8576acc5c05d6ce88f4e49bf65bdf0c62f91353c",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": true,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "0",
+          "ownerBalanceFormatted": "0",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        },
+        {
+          "token": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+          "tokenSymbol": "USDbC",
+          "tokenDecimals": 6,
+          "spender": "0x000000000000000000000000000000000000beef",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": false,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.000001",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        },
+        {
+          "token": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+          "tokenSymbol": "USDbC",
+          "tokenDecimals": 6,
+          "spender": "0x8576acc5c05d6ce88f4e49bf65bdf0c62f91353c",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": true,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.000001",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        },
+        {
+          "token": "0x50c5725949a6f0c72e6c4a641f24049a917db0cb",
+          "tokenSymbol": "DAI",
+          "tokenDecimals": 18,
+          "spender": "0x000000000000000000000000000000000000beef",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": false,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "0",
+          "ownerBalanceFormatted": "0",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        },
+        {
+          "token": "0x50c5725949a6f0c72e6c4a641f24049a917db0cb",
+          "tokenSymbol": "DAI",
+          "tokenDecimals": 18,
+          "spender": "0x8576acc5c05d6ce88f4e49bf65bdf0c62f91353c",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": true,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "0",
+          "ownerBalanceFormatted": "0",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        },
+        {
+          "token": "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42",
+          "tokenSymbol": "EURC",
+          "tokenDecimals": 6,
+          "spender": "0x000000000000000000000000000000000000beef",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": false,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.000001",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        },
+        {
+          "token": "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42",
+          "tokenSymbol": "EURC",
+          "tokenDecimals": 6,
+          "spender": "0x8576acc5c05d6ce88f4e49bf65bdf0c62f91353c",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": true,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.000001",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        },
+        {
+          "token": "0x4ed4e862860bed51a9570b96d89af5e1b0efefed",
+          "tokenSymbol": "DEGEN",
+          "tokenDecimals": 18,
+          "spender": "0x000000000000000000000000000000000000beef",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": false,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.000000000000000001",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        },
+        {
+          "token": "0x4ed4e862860bed51a9570b96d89af5e1b0efefed",
+          "tokenSymbol": "DEGEN",
+          "tokenDecimals": 18,
+          "spender": "0x8576acc5c05d6ce88f4e49bf65bdf0c62f91353c",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": true,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.000000000000000001",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        },
+        {
+          "token": "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b",
+          "tokenSymbol": "VIRTUAL",
+          "tokenDecimals": 18,
+          "spender": "0x000000000000000000000000000000000000beef",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": false,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.000000000000000001",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        },
+        {
+          "token": "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b",
+          "tokenSymbol": "VIRTUAL",
+          "tokenDecimals": 18,
+          "spender": "0x8576acc5c05d6ce88f4e49bf65bdf0c62f91353c",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": true,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.000000000000000001",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        },
+        {
+          "token": "0xc1cba3fcea344f92d9239c08c0568f6f2f0ee452",
+          "tokenSymbol": "wstETH",
+          "tokenDecimals": 18,
+          "spender": "0x000000000000000000000000000000000000beef",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": false,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "0",
+          "ownerBalanceFormatted": "0",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        },
+        {
+          "token": "0xc1cba3fcea344f92d9239c08c0568f6f2f0ee452",
+          "tokenSymbol": "wstETH",
+          "tokenDecimals": 18,
+          "spender": "0x8576acc5c05d6ce88f4e49bf65bdf0c62f91353c",
+          "spenderName": null,
+          "spenderType": "eoa",
+          "spenderSanctioned": true,
+          "allowance": "0",
+          "allowanceFormatted": "0",
+          "unlimited": false,
+          "ownerBalance": "0",
+          "ownerBalanceFormatted": "0",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "SAFE",
+          "reasonCodes": [
+            "NO_ALLOWANCE"
+          ],
+          "revokeTx": null
+        }
+      ],
+      "revokeBatch": [],
+      "sanctions": {
+        "completed": true,
+        "list": "OFAC Specially Designated Nationals (SDN) List",
+        "listDate": "12/18/2026",
+        "addressesInSnapshot": 127,
+        "hits": [
+          {
+            "role": "spender",
+            "address": "0x8576acc5c05d6ce88f4e49bf65bdf0c62f91353c",
+            "name": "Anton Nikolaeyvich ANDREYEV",
+            "programs": [
+              "CYBER2",
+              "ELECTION-EO13848"
+            ],
+            "sdnUid": "29703",
+            "assets": [
+              "ETH"
+            ]
+          }
+        ]
+      },
+      "checkedAt": "2026-12-28T08:16:06.932Z",
+      "meta": {
+        "multicallUsed": true,
+        "rpcUsed": "mainnet.base.org",
+        "rpcRequests": 1,
+        "cache": {
+          "code": {
+            "hits": 0,
+            "misses": 2,
+            "entries": 0,
+            "ttlSeconds": 21600
+          },
+          "tokenMeta": {
+            "hits": 0,
+            "misses": 0,
+            "entries": 0,
+            "ttlSeconds": 21600
+          }
+        },
+        "elapsedMs": 29,
+        "dataSources": "Direct Base JSON-RPC (Multicall3 aggregate3 / eth_call / eth_getCode) + bundled OFAC SDN snapshot",
+        "note": "Read-only scan. revokeTx entries are unsigned approve(spender, 0) transactions for the owner to review and sign. Permit2 internal allowances are not ERC-20 allowances and are not listed."
+      }
+    },
+    "stdioMcp": {
+      "verdict": "WARN",
+      "owner": "0x2f00007aa800286e002f7600a500cd924d00d359",
+      "ownerSanctioned": false,
+      "chain": "base",
+      "chainId": 8453,
+      "reasonCodes": [
+        "UNLIMITED_APPROVAL_CANONICAL_SPENDER"
+      ],
+      "scannedTokens": [
+        {
+          "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "symbol": "USDC",
+          "decimals": 6,
+          "registry": true
+        },
+        {
+          "address": "0x4200000000000000000000000000000000000006",
+          "symbol": "WETH",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+          "symbol": "cbBTC",
+          "decimals": 8,
+          "registry": true
+        },
+        {
+          "address": "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22",
+          "symbol": "cbETH",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+          "symbol": "AERO",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+          "symbol": "USDbC",
+          "decimals": 6,
+          "registry": true
+        },
+        {
+          "address": "0x50c5725949a6f0c72e6c4a641f24049a917db0cb",
+          "symbol": "DAI",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42",
+          "symbol": "EURC",
+          "decimals": 6,
+          "registry": true
+        },
+        {
+          "address": "0x4ed4e862860bed51a9570b96d89af5e1b0efefed",
+          "symbol": "DEGEN",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b",
+          "symbol": "VIRTUAL",
+          "decimals": 18,
+          "registry": true
+        },
+        {
+          "address": "0xc1cba3fcea344f92d9239c08c0568f6f2f0ee452",
+          "symbol": "wstETH",
+          "decimals": 18,
+          "registry": true
+        }
+      ],
+      "scannedSpenders": [
+        {
+          "address": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+          "name": "Permit2 (canonical)",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0x6ff5693b99212da76ad316178a184ab56d299b43",
+          "name": "Uniswap Universal Router (Base)",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0xfdf682f51fe81aa4898f0ae2163d8a55c127fbc7",
+          "name": "Uniswap Universal Router 2.1.1 (Base)",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0xd6145b2d3f379919e8cdeda7b97e37c4b2ca9c40",
+          "name": "Uniswap Universal Router 2.1.2 (Base)",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0x2626664c2603336e57b271c5c0b26f421741e481",
+          "name": "Uniswap V3 SwapRouter02 (Base)",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "name": "Aerodrome Router (Base)",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0xa238dd80c259a72e81d7e4664a9801593f98d1c5",
+          "name": "Aave V3 Pool (Base)",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0x111111125421ca6dc452d289314280a0f8842a65",
+          "name": "1inch Aggregation Router v6",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0xdef1c0ded9bec7f1a1670819833240f027b25eff",
+          "name": "0x Exchange Proxy",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0x0000000000001ff3684f28c67538d4d072c22734",
+          "name": "0x AllowanceHolder",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0x19ceead7105607cd444f5ad10dd51356436095a1",
+          "name": "Odos Router v2",
+          "type": "canonical",
+          "sanctioned": false
+        },
+        {
+          "address": "0x6131b5fae19ea4f9d964eac0408e4408b66337b5",
+          "name": "KyberSwap MetaAggregationRouterV2",
+          "type": "canonical",
+          "sanctioned": false
+        }
+      ],
+      "totalPairsChecked": 132,
+      "activeAllowancesCount": 7,
+      "flaggedCount": 7,
+      "highRiskCount": 0,
+      "warnCount": 7,
+      "safeCount": 0,
+      "allowances": [
+        {
+          "token": "0x4200000000000000000000000000000000000006",
+          "tokenSymbol": "WETH",
+          "tokenDecimals": 18,
+          "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "spenderName": "Aerodrome Router (Base)",
+          "spenderType": "canonical",
+          "spenderSanctioned": false,
+          "allowance": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+          "allowanceFormatted": "115792089237316195423570985008687907853269984665640564039457.584007913129639935",
+          "unlimited": true,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.000000000000000001",
+          "atRiskAmount": "1",
+          "atRiskAmountFormatted": "0.000000000000000001",
+          "riskLevel": "WARN",
+          "reasonCodes": [
+            "UNLIMITED_APPROVAL_CANONICAL_SPENDER"
+          ],
+          "revokeTx": {
+            "chainId": 8453,
+            "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+            "to": "0x4200000000000000000000000000000000000006",
+            "data": "0x095ea7b3000000000000000000000000cf77a3ba9a5ca399b7c97c74d54e5b1beb874e430000000000000000000000000000000000000000000000000000000000000000",
+            "value": "0x0",
+            "method": "approve(address,uint256)",
+            "args": {
+              "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+              "amount": "0"
+            }
+          }
+        },
+        {
+          "token": "0x4200000000000000000000000000000000000006",
+          "tokenSymbol": "WETH",
+          "tokenDecimals": 18,
+          "spender": "0x111111125421ca6dc452d289314280a0f8842a65",
+          "spenderName": "1inch Aggregation Router v6",
+          "spenderType": "canonical",
+          "spenderSanctioned": false,
+          "allowance": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+          "allowanceFormatted": "115792089237316195423570985008687907853269984665640564039457.584007913129639935",
+          "unlimited": true,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.000000000000000001",
+          "atRiskAmount": "1",
+          "atRiskAmountFormatted": "0.000000000000000001",
+          "riskLevel": "WARN",
+          "reasonCodes": [
+            "UNLIMITED_APPROVAL_CANONICAL_SPENDER"
+          ],
+          "revokeTx": {
+            "chainId": 8453,
+            "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+            "to": "0x4200000000000000000000000000000000000006",
+            "data": "0x095ea7b3000000000000000000000000111111125421ca6dc452d289314280a0f8842a650000000000000000000000000000000000000000000000000000000000000000",
+            "value": "0x0",
+            "method": "approve(address,uint256)",
+            "args": {
+              "spender": "0x111111125421ca6dc452d289314280a0f8842a65",
+              "amount": "0"
+            }
+          }
+        },
+        {
+          "token": "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22",
+          "tokenSymbol": "cbETH",
+          "tokenDecimals": 18,
+          "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+          "spenderName": "Permit2 (canonical)",
+          "spenderType": "canonical",
+          "spenderSanctioned": false,
+          "allowance": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+          "allowanceFormatted": "115792089237316195423570985008687907853269984665640564039457.584007913129639935",
+          "unlimited": true,
+          "ownerBalance": "145712499413",
+          "ownerBalanceFormatted": "0.000000145712499413",
+          "atRiskAmount": "145712499413",
+          "atRiskAmountFormatted": "0.000000145712499413",
+          "riskLevel": "WARN",
+          "reasonCodes": [
+            "UNLIMITED_APPROVAL_CANONICAL_SPENDER"
+          ],
+          "revokeTx": {
+            "chainId": 8453,
+            "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+            "to": "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22",
+            "data": "0x095ea7b3000000000000000000000000000000000022d473030f116ddee9f6b43ac78ba30000000000000000000000000000000000000000000000000000000000000000",
+            "value": "0x0",
+            "method": "approve(address,uint256)",
+            "args": {
+              "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+              "amount": "0"
+            }
+          }
+        },
+        {
+          "token": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+          "tokenSymbol": "AERO",
+          "tokenDecimals": 18,
+          "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "spenderName": "Aerodrome Router (Base)",
+          "spenderType": "canonical",
+          "spenderSanctioned": false,
+          "allowance": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+          "allowanceFormatted": "115792089237316195423570985008687907853269984665640564039457.584007913129639935",
+          "unlimited": true,
+          "ownerBalance": "0",
+          "ownerBalanceFormatted": "0",
+          "atRiskAmount": "0",
+          "atRiskAmountFormatted": "0",
+          "riskLevel": "WARN",
+          "reasonCodes": [
+            "UNLIMITED_APPROVAL_CANONICAL_SPENDER"
+          ],
+          "revokeTx": {
+            "chainId": 8453,
+            "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+            "to": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+            "data": "0x095ea7b3000000000000000000000000cf77a3ba9a5ca399b7c97c74d54e5b1beb874e430000000000000000000000000000000000000000000000000000000000000000",
+            "value": "0x0",
+            "method": "approve(address,uint256)",
+            "args": {
+              "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+              "amount": "0"
+            }
+          }
+        },
+        {
+          "token": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+          "tokenSymbol": "USDbC",
+          "tokenDecimals": 6,
+          "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "spenderName": "Aerodrome Router (Base)",
+          "spenderType": "canonical",
+          "spenderSanctioned": false,
+          "allowance": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+          "allowanceFormatted": "115792089237316195423570985008687907853269984665640564039457584007913129.639935",
+          "unlimited": true,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.000001",
+          "atRiskAmount": "1",
+          "atRiskAmountFormatted": "0.000001",
+          "riskLevel": "WARN",
+          "reasonCodes": [
+            "UNLIMITED_APPROVAL_CANONICAL_SPENDER"
+          ],
+          "revokeTx": {
+            "chainId": 8453,
+            "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+            "to": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+            "data": "0x095ea7b3000000000000000000000000cf77a3ba9a5ca399b7c97c74d54e5b1beb874e430000000000000000000000000000000000000000000000000000000000000000",
+            "value": "0x0",
+            "method": "approve(address,uint256)",
+            "args": {
+              "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+              "amount": "0"
+            }
+          }
+        },
+        {
+          "token": "0x4ed4e862860bed51a9570b96d89af5e1b0efefed",
+          "tokenSymbol": "DEGEN",
+          "tokenDecimals": 18,
+          "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "spenderName": "Aerodrome Router (Base)",
+          "spenderType": "canonical",
+          "spenderSanctioned": false,
+          "allowance": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+          "allowanceFormatted": "115792089237316195423570985008687907853269984665640564039457.584007913129639935",
+          "unlimited": true,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.000000000000000001",
+          "atRiskAmount": "1",
+          "atRiskAmountFormatted": "0.000000000000000001",
+          "riskLevel": "WARN",
+          "reasonCodes": [
+            "UNLIMITED_APPROVAL_CANONICAL_SPENDER"
+          ],
+          "revokeTx": {
+            "chainId": 8453,
+            "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+            "to": "0x4ed4e862860bed51a9570b96d89af5e1b0efefed",
+            "data": "0x095ea7b3000000000000000000000000cf77a3ba9a5ca399b7c97c74d54e5b1beb874e430000000000000000000000000000000000000000000000000000000000000000",
+            "value": "0x0",
+            "method": "approve(address,uint256)",
+            "args": {
+              "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+              "amount": "0"
+            }
+          }
+        },
+        {
+          "token": "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b",
+          "tokenSymbol": "VIRTUAL",
+          "tokenDecimals": 18,
+          "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "spenderName": "Aerodrome Router (Base)",
+          "spenderType": "canonical",
+          "spenderSanctioned": false,
+          "allowance": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+          "allowanceFormatted": "115792089237316195423570985008687907853269984665640564039457.584007913129639935",
+          "unlimited": true,
+          "ownerBalance": "1",
+          "ownerBalanceFormatted": "0.000000000000000001",
+          "atRiskAmount": "1",
+          "atRiskAmountFormatted": "0.000000000000000001",
+          "riskLevel": "WARN",
+          "reasonCodes": [
+            "UNLIMITED_APPROVAL_CANONICAL_SPENDER"
+          ],
+          "revokeTx": {
+            "chainId": 8453,
+            "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+            "to": "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b",
+            "data": "0x095ea7b3000000000000000000000000cf77a3ba9a5ca399b7c97c74d54e5b1beb874e430000000000000000000000000000000000000000000000000000000000000000",
+            "value": "0x0",
+            "method": "approve(address,uint256)",
+            "args": {
+              "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+              "amount": "0"
+            }
+          }
+        }
+      ],
+      "revokeBatch": [
+        {
+          "token": "0x4200000000000000000000000000000000000006",
+          "tokenSymbol": "WETH",
+          "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "riskLevel": "WARN",
+          "chainId": 8453,
+          "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+          "to": "0x4200000000000000000000000000000000000006",
+          "data": "0x095ea7b3000000000000000000000000cf77a3ba9a5ca399b7c97c74d54e5b1beb874e430000000000000000000000000000000000000000000000000000000000000000",
+          "value": "0x0",
+          "method": "approve(address,uint256)",
+          "args": {
+            "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+            "amount": "0"
+          }
+        },
+        {
+          "token": "0x4200000000000000000000000000000000000006",
+          "tokenSymbol": "WETH",
+          "spender": "0x111111125421ca6dc452d289314280a0f8842a65",
+          "riskLevel": "WARN",
+          "chainId": 8453,
+          "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+          "to": "0x4200000000000000000000000000000000000006",
+          "data": "0x095ea7b3000000000000000000000000111111125421ca6dc452d289314280a0f8842a650000000000000000000000000000000000000000000000000000000000000000",
+          "value": "0x0",
+          "method": "approve(address,uint256)",
+          "args": {
+            "spender": "0x111111125421ca6dc452d289314280a0f8842a65",
+            "amount": "0"
+          }
+        },
+        {
+          "token": "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22",
+          "tokenSymbol": "cbETH",
+          "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+          "riskLevel": "WARN",
+          "chainId": 8453,
+          "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+          "to": "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22",
+          "data": "0x095ea7b3000000000000000000000000000000000022d473030f116ddee9f6b43ac78ba30000000000000000000000000000000000000000000000000000000000000000",
+          "value": "0x0",
+          "method": "approve(address,uint256)",
+          "args": {
+            "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+            "amount": "0"
+          }
+        },
+        {
+          "token": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+          "tokenSymbol": "AERO",
+          "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "riskLevel": "WARN",
+          "chainId": 8453,
+          "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+          "to": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+          "data": "0x095ea7b3000000000000000000000000cf77a3ba9a5ca399b7c97c74d54e5b1beb874e430000000000000000000000000000000000000000000000000000000000000000",
+          "value": "0x0",
+          "method": "approve(address,uint256)",
+          "args": {
+            "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+            "amount": "0"
+          }
+        },
+        {
+          "token": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+          "tokenSymbol": "USDbC",
+          "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "riskLevel": "WARN",
+          "chainId": 8453,
+          "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+          "to": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+          "data": "0x095ea7b3000000000000000000000000cf77a3ba9a5ca399b7c97c74d54e5b1beb874e430000000000000000000000000000000000000000000000000000000000000000",
+          "value": "0x0",
+          "method": "approve(address,uint256)",
+          "args": {
+            "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+            "amount": "0"
+          }
+        },
+        {
+          "token": "0x4ed4e862860bed51a9570b96d89af5e1b0efefed",
+          "tokenSymbol": "DEGEN",
+          "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "riskLevel": "WARN",
+          "chainId": 8453,
+          "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+          "to": "0x4ed4e862860bed51a9570b96d89af5e1b0efefed",
+          "data": "0x095ea7b3000000000000000000000000cf77a3ba9a5ca399b7c97c74d54e5b1beb874e430000000000000000000000000000000000000000000000000000000000000000",
+          "value": "0x0",
+          "method": "approve(address,uint256)",
+          "args": {
+            "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+            "amount": "0"
+          }
+        },
+        {
+          "token": "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b",
+          "tokenSymbol": "VIRTUAL",
+          "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+          "riskLevel": "WARN",
+          "chainId": 8453,
+          "from": "0x2f00007aa800286e002f7600a500cd924d00d359",
+          "to": "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b",
+          "data": "0x095ea7b3000000000000000000000000cf77a3ba9a5ca399b7c97c74d54e5b1beb874e430000000000000000000000000000000000000000000000000000000000000000",
+          "value": "0x0",
+          "method": "approve(address,uint256)",
+          "args": {
+            "spender": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+            "amount": "0"
+          }
+        }
+      ],
+      "sanctions": {
+        "completed": true,
+        "list": "OFAC Specially Designated Nationals (SDN) List",
+        "listDate": "12/18/2026",
+        "addressesInSnapshot": 127,
+        "hits": []
+      },
+      "checkedAt": "2026-12-28T08:16:08.106Z",
+      "meta": {
+        "multicallUsed": true,
+        "rpcUsed": "mainnet.base.org",
+        "rpcRequests": 1,
+        "cache": {
+          "code": {
+            "hits": 0,
+            "misses": 0,
+            "entries": 0,
+            "ttlSeconds": 21600
+          },
+          "tokenMeta": {
+            "hits": 0,
+            "misses": 0,
+            "entries": 0,
+            "ttlSeconds": 21600
+          }
+        },
+        "elapsedMs": 98,
+        "dataSources": "Direct Base JSON-RPC (Multicall3 aggregate3 / eth_call / eth_getCode) + bundled OFAC SDN snapshot",
+        "note": "Read-only scan. revokeTx entries are unsigned approve(spender, 0) transactions for the owner to review and sign. Permit2 internal allowances are not ERC-20 allowances and are not listed."
+      }
+    }
+  }
+}

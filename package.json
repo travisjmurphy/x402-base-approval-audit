@@ -1,0 +1,53 @@
+{
+  "name": "x402-base-approval-audit",
+  "version": "1.0.0",
+  "description": "Base wallet token allowance & revoke-calldata scanner (Cloudflare Worker x402 v2 + stdio/HTTP MCP server): audits ERC-20 approvals across bundled Base tokens and canonical spenders via direct Base RPC + Multicall3, flags risky allowances, and returns ready-to-sign approve(spender, 0) revoke calldata.",
+  "type": "module",
+  "bin": {
+    "x402-base-approval-audit": "./built/mcp-stdio.js"
+  },
+  "exports": {
+    ".": "./built/app.js",
+    "./worker": "./built/worker.js",
+    "./mcp": "./built/mcp-core.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x built/mcp-stdio.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json --noEmit",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "mcp:stdio": "node built/mcp-stdio.js",
+    "smoke:live": "node scripts/live-smoke.mjs",
+    "check:runtime": "node scripts/runtime-check-dev.mjs",
+    "scan:secrets": "node scripts/secret-scan.mjs",
+    "verify:registry": "node scripts/verify-registry.mjs"
+  },
+  "dependencies": {
+    "@coinbase/x402": "^2.1.0",
+    "@x402/core": "^2.31.0",
+    "@x402/evm": "^2.31.0",
+    "@x402/extensions": "^2.32.0",
+    "@x402/hono": "^2.31.0",
+    "hono": "^4.13.18"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "@types/node": "^24.0.0",
+    "wrangler": "^4.166.0"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "license": "MIT",
+  "keywords": [
+    "x402",
+    "mcp",
+    "base",
+    "approvals",
+    "allowance",
+    "revoke",
+    "wallet-security",
+    "cloudflare-workers",
+    "ai-agents",
+    "erc20"
+  ]
+}
